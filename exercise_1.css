@@ -1,0 +1,19 @@
+.box {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+.red {
+    background-color: red;
+}
+
+.green {
+    background-color: green;
+    margin-left: 50px;
+}
+
+.blue {
+    background-color: blue;
+    margin-left: 100px;
+}
